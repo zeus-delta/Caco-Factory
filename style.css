@@ -1,0 +1,138 @@
+:root {
+  --yellow: #f4b400;
+  --dark: #1f1d18;
+  --cream: #fffaf0;
+  --orange: #be4b24;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: var(--dark);
+  background: var(--cream);
+  line-height: 1.6;
+}
+
+header {
+  min-height: 70vh;
+  display: grid;
+  place-items: center;
+  padding: 2rem;
+  text-align: center;
+  background: linear-gradient(rgba(31, 29, 24, 0.65), rgba(31, 29, 24, 0.65)),
+    linear-gradient(135deg, #df7f32, #7a3d1f);
+}
+
+header h1 {
+  margin: 0;
+  color: #fff;
+  font-size: clamp(3rem, 10vw, 7rem);
+  line-height: 1;
+}
+
+header p {
+  color: #fff;
+  font-size: 1.25rem;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 1rem;
+  background: var(--yellow);
+}
+
+nav a {
+  color: var(--dark);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+nav a:hover,
+nav a:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+section {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 4rem 1.25rem;
+}
+
+h2 {
+  color: var(--orange);
+  font-size: clamp(2rem, 5vw, 3.5rem);
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+
+.card {
+  padding: 1.5rem;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.card h3 {
+  margin-top: 0;
+}
+
+.button {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.8rem 1.2rem;
+  border-radius: 6px;
+  background: var(--orange);
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.button:hover,
+.button:focus-visible {
+  background: #963b1c;
+}
+
+:focus-visible {
+  outline: 3px solid #1769aa;
+  outline-offset: 3px;
+}
+
+footer {
+  padding: 2rem;
+  background: var(--dark);
+  color: #fff;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  header {
+    min-height: 55vh;
+  }
+
+  section {
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
