@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Caco Factory | Funchal</title>
+  <meta name="description" content="Conheça o Caco Factory no Funchal, Madeira. Consulte o menu, horário e localização.">
+
+  <style>
+    :root {
+      --yellow: #f4b400;
+      --dark: #1f1d18;
+      --cream: #fffaf0;
+      --orange: #be4b24;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: var(--dark);
+      background: var(--cream);
+      line-height: 1.6;
+    }
+
+    header {
+      min-height: 70vh;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      padding: 2rem;
+      background:
+        linear-gradient(rgba(31, 29, 24, .65), rgba(31, 29, 24, .65)),
+        linear-gradient(135deg, #df7f32, #7a3d1f);
+    }
+
+    header h1 {
+      margin: 0;
+      color: white;
+      font-size: clamp(3rem, 10vw, 7rem);
+      line-height: 1;
+    }
+
+    header p {
+      color: white;
+      font-size: 1.25rem;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      padding: 1rem;
+      background: var(--yellow);
+    }
+
+    nav a {
+      color: var(--dark);
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    section {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 4rem 1.25rem;
+    }
+
+    h2 {
+      color: var(--orange);
+      font-size: clamp(2rem, 5vw, 3.5rem);
+    }
+
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      padding: 1.5rem;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, .08);
+    }
+
+    .card h3 { margin-top: 0; }
+
+    .button {
+      display: inline-block;
+      margin-top: 1rem;
+      padding: .8rem 1.2rem;
+      border-radius: 6px;
+      background: var(--orange);
+      color: white;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    footer {
+      padding: 2rem;
+      text-align: center;
+      background: var(--dark);
+      color: white;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div>
+      <h1>CACO FACTORY</h1>
+      <p>Funchal · Madeira</p>
+    </div>
+  </header>
+
+  <nav aria-label="Navegação principal">
+    <a href="#menu">Menu</a>
+    <a href="#horario">Horário</a>
+    <a href="#localizacao">Localização</a>
+  </nav>
+
+  <main>
+    <section id="menu">
+      <h2>O nosso menu</h2>
+      <p>Sabores locais feitos com ingredientes frescos.</p>
+
+      <div class="menu-grid">
+        <article class="card">
+          <h3>Entradas</h3>
+          <p>Exemplo de entrada</p>
+        </article>
+
+        <article class="card">
+          <h3>Pratos principais</h3>
+          <p>Exemplo de prato principal</p>
+        </article>
+
+        <article class="card">
+          <h3>Bebidas</h3>
+          <p>Exemplo de bebida</p>
+        </article>
+      </div>
+
+      <p><small>Substitua os exemplos pelos pratos e preços oficiais.</small></p>
+    </section>
+
+    <section id="horario">
+      <h2>Horário</h2>
+      <p><strong>Segunda a Domingo:</strong> confirmar horário oficial</p>
+      <p><small>Insira os horários antes de publicar.</small></p>
+    </section>
+
+    <section id="localizacao">
+      <h2>Localização</h2>
+      <p>Funchal, Madeira</p>
+
+      <a class="button"
+         href="https://maps.apple/p/sU5mX9rxNB7WBp"
+         target="_blank"
+         rel="noopener noreferrer">
+        Abrir no Apple Maps
+      </a>
+    </section>
+  </main>
+
+  <footer>
+    © <span id="year"></span> Caco Factory
+  </footer>
+
+  <script>
+    document.getElementId("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
