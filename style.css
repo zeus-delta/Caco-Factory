@@ -4,6 +4,8 @@ root {
   --cream: #fffaf0;
   --orange: #be4b24;
   --hours-accent: #8f351d;
+  --logo-gold: #d6b264;
+  --logo-cream: #ead9b5;
 }
 
 * {
@@ -41,16 +43,16 @@ header {
 
 header h1 {
   margin: 0;
-  color: #fff;
+  color: var(--logo-gold);
   font-size: clamp(3rem, 10vw, 7rem);
   line-height: 1;
-  text-shadow: 0 2px 18px rgba(0, 0, 0, 0.45);
+  text-shadow: 0 2px 14px rgba(20, 19, 24, 0.45);
 }
 
 header p {
-  color: #fff;
+  color: var(--logo-cream);
   font-size: 1.25rem;
-  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
+  text-shadow: 0 2px 12px rgba(20, 19, 24, 0.5);
 }
 
 nav {
