@@ -90,7 +90,7 @@
 
     .button {
       display: inline-block;
-      margin-top: 1rem;
+      margin: .5rem .5rem .5rem 0;
       padding: .8rem 1.2rem;
       border-radius: 6px;
       background: var(--orange);
@@ -99,11 +99,23 @@
       text-decoration: none;
     }
 
+    .map-embed {
+      width: 100%;
+      height: 400px;
+      margin-top: 1.5rem;
+      border: 0;
+      border-radius: 10px;
+    }
+
     footer {
       padding: 2rem;
       text-align: center;
       background: var(--dark);
       color: white;
+    }
+
+    @media (max-width: 600px) {
+      .map-embed { height: 300px; }
     }
   </style>
 </head>
@@ -158,11 +170,27 @@
       <p>Funchal, Madeira</p>
 
       <a class="button"
+         href="https://www.google.com/maps/search/?api=1&query=Caco+Factory%2C+Funchal%2C+Madeira"
+         target="_blank"
+         rel="noopener noreferrer">
+        Abrir no Google Maps
+      </a>
+
+      <a class="button"
          href="https://maps.apple/p/sU5mX9rxNB7WBp"
          target="_blank"
          rel="noopener noreferrer">
         Abrir no Apple Maps
       </a>
+
+      <iframe
+        class="map-embed"
+        title="Mapa do Caco Factory em Funchal"
+        src="https://www.google.com/maps?q=Caco+Factory%2C+Funchal%2C+Madeira&output=embed"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        allowfullscreen>
+      </iframe>
     </section>
   </main>
 
@@ -171,7 +199,7 @@
   </footer>
 
   <script>
-    document.getElementId("year").textContent = new Date().getFullYear();
+    document.getElementById("year").textContent = new Date().getFullYear();
   </script>
 </body>
 </html>
