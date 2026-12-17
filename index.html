@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Caco Factory | Funchal</title>
   <meta name="description" content="Consulte o menu, horário, localização, galeria e comodidades do Caco Factory no Funchal, Madeira.">
-  <link rel="stylesheet" href="style.css?v=9">
+  <link rel="stylesheet" href="style.css?v=10">
 </head>
 
 <body>
@@ -13,132 +13,134 @@
     <div class="hero-topbar">
       <h1 class="brand">Caco Factory</h1>
       <nav class="hero-nav" aria-label="Navegação principal">
-        <a href="#menu">Menu</a>
-        <a href="#horario">Horário</a>
-        <a href="#localizacao">Localização</a>
-        <a href="#visite-nos">Visite-nos</a>
-        <a href="#sobre">Sobre</a>
-        <a href="#galeria">Galeria</a>
+        <a href="#menu" data-pt="Menu" data-en="Menu">Menu</a>
+        <a href="#horario" data-pt="Horário" data-en="Hours">Horário</a>
+        <a href="#localizacao" data-pt="Localização" data-en="Location">Localização</a>
+        <a href="#visite-nos" data-pt="Visite-nos" data-en="Visit us">Visite-nos</a>
+        <a href="#sobre" data-pt="Sobre" data-en="About">Sobre</a>
+        <a href="#galeria" data-pt="Galeria" data-en="Gallery">Galeria</a>
+        <button class="language-toggle" type="button" aria-label="Mudar para inglês" aria-pressed="false">
+          <span class="language-flag" aria-hidden="true">🇬🇧</span>
+          <span class="language-label">English</span>
+        </button>
       </nav>
     </div>
   </header>
 
   <main>
     <section id="menu" class="menu-section">
-      <h2>Menu</h2>
-      <p>Explore as nossas opções para comer e beber.</p>
+      <h2 data-pt="Menu" data-en="Menu">Menu</h2>
+      <p data-pt="Explore as nossas opções para comer e beber." data-en="Explore our food and drink options.">Explore as nossas opções para comer e beber.</p>
 
-      <h3 class="menu-category-title">Para comer</h3>
+      <h3 class="menu-category-title" data-pt="Para comer" data-en="Food">Para comer</h3>
       <div class="menu-grid">
         <article class="card menu-item">
           <div class="menu-item-heading"><h3>Porto Santo</h3><span class="menu-price">6 €</span></div>
-          <p class="menu-description">Bolo do caco com manteiga de alho</p>
+          <p class="menu-description" data-pt="Bolo do caco com manteiga de alho" data-en="Bolo do caco with garlic butter">Bolo do caco com manteiga de alho</p>
         </article>
         <article class="card menu-item">
           <div class="menu-item-heading"><h3>Porto Santo pequeno</h3><span class="menu-price">4 €</span></div>
-          <p class="menu-description">Bolo do caco com manteiga de alho</p>
+          <p class="menu-description" data-pt="Bolo do caco com manteiga de alho" data-en="Bolo do caco with garlic butter">Bolo do caco com manteiga de alho</p>
         </article>
         <article class="card menu-item">
           <div class="menu-item-heading"><h3>Seixal</h3><span class="menu-price">5 €</span></div>
-          <p class="menu-description">Bolo do caco com chouriço</p>
+          <p class="menu-description" data-pt="Bolo do caco com chouriço" data-en="Bolo do caco with chorizo">Bolo do caco com chouriço</p>
         </article>
         <article class="card menu-item">
           <div class="menu-item-heading"><h3>Funchal</h3><span class="menu-price">5,20 €</span></div>
-          <p class="menu-description">Bolo do caco com queijo e bacon</p>
+          <p class="menu-description" data-pt="Bolo do caco com queijo e bacon" data-en="Bolo do caco with cheese and bacon">Bolo do caco com queijo e bacon</p>
         </article>
         <article class="card menu-item">
           <div class="menu-item-heading"><h3>Porto Moniz</h3><span class="menu-price">5,20 €</span></div>
-          <p class="menu-description">Bolo do caco com salsicha</p>
+          <p class="menu-description" data-pt="Bolo do caco com salsicha" data-en="Bolo do caco with sausage">Bolo do caco com salsicha</p>
         </article>
         <article class="card menu-item">
           <div class="menu-item-heading"><h3>Monte</h3><span class="menu-price">5,20 €</span></div>
-          <p class="menu-description">Bolo do caco com queijo branco</p>
+          <p class="menu-description" data-pt="Bolo do caco com queijo branco" data-en="Bolo do caco with white cheese">Bolo do caco com queijo branco</p>
         </article>
         <article class="card menu-item">
           <div class="menu-item-heading"><h3>Santana</h3><span class="menu-price">6 €</span></div>
-          <p class="menu-description">Bolo do caco com carne de vinho e alhos</p>
+          <p class="menu-description" data-pt="Bolo do caco com carne de vinho e alhos" data-en="Bolo do caco with beef marinated in wine and garlic">Bolo do caco com carne de vinho e alhos</p>
         </article>
       </div>
 
-      <h3 class="menu-category-title">Para beber</h3>
+      <h3 class="menu-category-title" data-pt="Para beber" data-en="Drinks">Para beber</h3>
       <div class="menu-grid drinks-grid">
-        <article class="card menu-item"><div class="menu-item-heading"><h3>Sumos</h3><span class="menu-price">2 €</span></div></article>
-        <article class="card menu-item"><div class="menu-item-heading"><h3>Cerveja</h3><span class="menu-price">2 €</span></div></article>
-        <article class="card menu-item"><div class="menu-item-heading"><h3>Água pequena</h3><span class="menu-price">1,30 €</span></div></article>
-        <article class="card menu-item"><div class="menu-item-heading"><h3>Água grande</h3><span class="menu-price">3,50 €</span></div></article>
-        <article class="card menu-item"><div class="menu-item-heading"><h3>Água com gás</h3><span class="menu-price">2 €</span></div></article>
-        <article class="card menu-item"><div class="menu-item-heading"><h3>Cacau</h3><span class="menu-price">2,50 €</span></div></article>
-        <article class="card menu-item"><div class="menu-item-heading"><h3>Café de cevada</h3><span class="menu-price">2,50 €</span></div></article>
+        <article class="card menu-item"><div class="menu-item-heading"><h3 data-pt="Sumos" data-en="Juices">Sumos</h3><span class="menu-price">2 €</span></div></article>
+        <article class="card menu-item"><div class="menu-item-heading"><h3 data-pt="Cerveja" data-en="Beer">Cerveja</h3><span class="menu-price">2 €</span></div></article>
+        <article class="card menu-item"><div class="menu-item-heading"><h3 data-pt="Água pequena" data-en="Small water">Água pequena</h3><span class="menu-price">1,30 €</span></div></article>
+        <article class="card menu-item"><div class="menu-item-heading"><h3 data-pt="Água grande" data-en="Large water">Água grande</h3><span class="menu-price">3,50 €</span></div></article>
+        <article class="card menu-item"><div class="menu-item-heading"><h3 data-pt="Água com gás" data-en="Sparkling water">Água com gás</h3><span class="menu-price">2 €</span></div></article>
+        <article class="card menu-item"><div class="menu-item-heading"><h3 data-pt="Cacau" data-en="Cocoa">Cacau</h3><span class="menu-price">2,50 €</span></div></article>
+        <article class="card menu-item"><div class="menu-item-heading"><h3 data-pt="Café de cevada" data-en="Barley coffee">Café de cevada</h3><span class="menu-price">2,50 €</span></div></article>
       </div>
     </section>
 
     <section id="sobre" class="about-section">
-      <h2>Sobre</h2>
-      <p class="section-kicker">Conheça o Caco Factory</p>
+      <h2 data-pt="Sobre" data-en="About">Sobre</h2>
+      <p class="section-kicker" data-pt="Conheça o Caco Factory" data-en="Get to know Caco Factory">Conheça o Caco Factory</p>
 
       <div class="about-grid">
-        <article class="about-card"><h3>Cozinha</h3><p>Europeia e portuguesa</p></article>
-        <article class="about-card"><h3>Refeições</h3><p>Almoço e brunch</p></article>
-        <article class="about-card"><h3>Preço</h3><p>6€ - 8€</p></article>
+        <article class="about-card"><h3 data-pt="Cozinha" data-en="Cuisine">Cozinha</h3><p data-pt="Europeia e portuguesa" data-en="European and Portuguese">Europeia e portuguesa</p></article>
+        <article class="about-card"><h3 data-pt="Refeições" data-en="Meal types">Refeições</h3><p data-pt="Almoço e brunch" data-en="Lunch and brunch">Almoço e brunch</p></article>
+        <article class="about-card"><h3 data-pt="Preço" data-en="Price">Preço</h3><p>6€ - 8€</p></article>
         <article class="about-card about-features">
-          <h3>Comodidades e serviços</h3>
+          <h3 data-pt="Comodidades e serviços" data-en="Features and services">Comodidades e serviços</h3>
           <ul>
-            <li>Pagamentos digitais</li>
-            <li>Wi-Fi gratuito</li>
-            <li>Bar completo</li>
-            <li>Lugares sentados</li>
-            <li>Bebidas alcoólicas</li>
-            <li>Serviço de mesa</li>
-            <li>Take-away</li>
-            <li>Acessível a cadeiras de rodas</li>
+            <li data-pt="Pagamentos digitais" data-en="Digital payments">Pagamentos digitais</li>
+            <li data-pt="Wi-Fi gratuito" data-en="Free Wi-Fi">Wi-Fi gratuito</li>
+            <li data-pt="Bar completo" data-en="Full bar">Bar completo</li>
+            <li data-pt="Lugares sentados" data-en="Seating">Lugares sentados</li>
+            <li data-pt="Bebidas alcoólicas" data-en="Alcohol served">Bebidas alcoólicas</li>
+            <li data-pt="Serviço de mesa" data-en="Table service">Serviço de mesa</li>
+            <li data-pt="Take-away" data-en="Takeout">Take-away</li>
+            <li data-pt="Acessível a cadeiras de rodas" data-en="Wheelchair accessible">Acessível a cadeiras de rodas</li>
           </ul>
         </article>
       </div>
     </section>
 
     <section id="galeria" class="gallery-section">
-      <h2>Galeria</h2>
+      <h2 data-pt="Galeria" data-en="Gallery">Galeria</h2>
       <div class="gallery-grid">
-        <img src="gallery/IMG_1329.jpeg" alt="Fotografia do Caco Factory, imagem 1329" loading="lazy" decoding="async">
-        <img src="gallery/IMG_1330.jpeg" alt="Fotografia do Caco Factory, imagem 1330" loading="lazy" decoding="async">
-        <img src="gallery/IMG_1331.jpeg" alt="Fotografia do Caco Factory, imagem 1331" loading="lazy" decoding="async">
-        <img src="gallery/IMG_1332.jpeg" alt="Fotografia do Caco Factory, imagem 1332" loading="lazy" decoding="async">
-        <img src="gallery/IMG_1333.jpeg" alt="Fotografia do Caco Factory, imagem 1333" loading="lazy" decoding="async">
-        <img src="gallery/IMG_1334.jpeg" alt="Fotografia do Caco Factory, imagem 1334" loading="lazy" decoding="async">
-        <img src="gallery/IMG_1335.jpeg" alt="Fotografia do Caco Factory, imagem 1335" loading="lazy" decoding="async">
-        <img src="gallery/IMG_1336.jpeg" alt="Fotografia do Caco Factory, imagem 1336" loading="lazy" decoding="async">
+        <img src="gallery/IMG_1329.jpeg" alt="Fotografia do Caco Factory, imagem 1329" data-alt-pt="Fotografia do Caco Factory, imagem 1329" data-alt-en="Caco Factory photo, image 1329" loading="lazy" decoding="async">
+        <img src="gallery/IMG_1330.jpeg" alt="Fotografia do Caco Factory, imagem 1330" data-alt-pt="Fotografia do Caco Factory, imagem 1330" data-alt-en="Caco Factory photo, image 1330" loading="lazy" decoding="async">
+        <img src="gallery/IMG_1331.jpeg" alt="Fotografia do Caco Factory, imagem 1331" data-alt-pt="Fotografia do Caco Factory, imagem 1331" data-alt-en="Caco Factory photo, image 1331" loading="lazy" decoding="async">
+        <img src="gallery/IMG_1332.jpeg" alt="Fotografia do Caco Factory, imagem 1332" data-alt-pt="Fotografia do Caco Factory, imagem 1332" data-alt-en="Caco Factory photo, image 1332" loading="lazy" decoding="async">
+        <img src="gallery/IMG_1333.jpeg" alt="Fotografia do Caco Factory, imagem 1333" data-alt-pt="Fotografia do Caco Factory, imagem 1333" data-alt-en="Caco Factory photo, image 1333" loading="lazy" decoding="async">
+        <img src="gallery/IMG_1334.jpeg" alt="Fotografia do Caco Factory, imagem 1334" data-alt-pt="Fotografia do Caco Factory, imagem 1334" data-alt-en="Caco Factory photo, image 1334" loading="lazy" decoding="async">
+        <img src="gallery/IMG_1335.jpeg" alt="Fotografia do Caco Factory, imagem 1335" data-alt-pt="Fotografia do Caco Factory, imagem 1335" data-alt-en="Caco Factory photo, image 1335" loading="lazy" decoding="async">
+        <img src="gallery/IMG_1336.jpeg" alt="Fotografia do Caco Factory, imagem 1336" data-alt-pt="Fotografia do Caco Factory, imagem 1336" data-alt-en="Caco Factory photo, image 1336" loading="lazy" decoding="async">
       </div>
     </section>
 
     <section id="horario" class="hours-section">
-      <h2>Horários</h2>
-      <p class="section-kicker">Venha encontrar-nos</p>
+      <h2 data-pt="Horários" data-en="Opening hours">Horários</h2>
+      <p class="section-kicker" data-pt="Venha encontrar-nos" data-en="Come and visit us">Venha encontrar-nos</p>
 
       <div class="hours-card">
-        <div class="hours-row"><span>Segunda-feira</span><time>11:00–18:00</time></div>
-        <div class="hours-row"><span>Terça-feira</span><time>11:00–18:00</time></div>
-        <div class="hours-row"><span>Quarta-feira</span><time>11:00–18:00</time></div>
-        <div class="hours-row"><span>Quinta-feira</span><time>11:00–18:00</time></div>
-        <div class="hours-row"><span>Sexta-feira</span><time>11:00–18:00</time></div>
-        <div class="hours-row"><span>Sábado</span><time>11:00–15:00</time></div>
-        <div class="hours-row closed"><span>Domingo</span><time>Encerrado</time></div>
+        <div class="hours-row"><span data-pt="Segunda-feira" data-en="Monday">Segunda-feira</span><time>11:00–18:00</time></div>
+        <div class="hours-row"><span data-pt="Terça-feira" data-en="Tuesday">Terça-feira</span><time>11:00–18:00</time></div>
+        <div class="hours-row"><span data-pt="Quarta-feira" data-en="Wednesday">Quarta-feira</span><time>11:00–18:00</time></div>
+        <div class="hours-row"><span data-pt="Quinta-feira" data-en="Thursday">Quinta-feira</span><time>11:00–18:00</time></div>
+        <div class="hours-row"><span data-pt="Sexta-feira" data-en="Friday">Sexta-feira</span><time>11:00–18:00</time></div>
+        <div class="hours-row"><span data-pt="Sábado" data-en="Saturday">Sábado</span><time>11:00–15:00</time></div>
+        <div class="hours-row closed"><span data-pt="Domingo" data-en="Sunday">Domingo</span><time data-pt="Encerrado" data-en="Closed">Encerrado</time></div>
       </div>
     </section>
 
     <section id="localizacao">
-      <h2>Localização</h2>
+      <h2 data-pt="Localização" data-en="Location">Localização</h2>
       <p>Rampa do Cidrão, Funchal, Ilha da Madeira</p>
 
-      <a class="button"
-         href="https://www.google.com/maps/search/?api=1&amp;query=Caco+Factory%2C+Rampa+do+Cidr%C3%A3o%2C+Funchal%2C+Madeira"
-         target="_blank" rel="noopener noreferrer">Abrir no Google Maps</a>
-      <a class="button"
-         href="https://maps.apple/p/sU5mX9rxNB7WBp"
-         target="_blank" rel="noopener noreferrer">Abrir no Apple Maps</a>
+      <a class="button" href="https://www.google.com/maps/search/?api=1&amp;query=Caco+Factory%2C+Rampa+do+Cidr%C3%A3o%2C+Funchal%2C+Madeira" target="_blank" rel="noopener noreferrer" data-pt="Abrir no Google Maps" data-en="Open in Google Maps">Abrir no Google Maps</a>
+      <a class="button" href="https://maps.apple/p/sU5mX9rxNB7WBp" target="_blank" rel="noopener noreferrer" data-pt="Abrir no Apple Maps" data-en="Open in Apple Maps">Abrir no Apple Maps</a>
 
       <iframe
         class="map-embed"
         title="Mapa do Caco Factory em Funchal"
+        data-title-pt="Mapa do Caco Factory em Funchal"
+        data-title-en="Map of Caco Factory in Funchal"
         src="https://www.google.com/maps?q=Caco+Factory%2C+Rampa+do+Cidr%C3%A3o%2C+Funchal%2C+Madeira&amp;output=embed"
         loading="lazy"
         referrerpolicy="no-referrer-when-downgrade"
@@ -148,9 +150,9 @@
     </section>
 
     <section id="visite-nos">
-      <h2>Visite-nos</h2>
+      <h2 data-pt="Visite-nos" data-en="Visit us">Visite-nos</h2>
       <address>
-        <p><strong>Morada</strong><br>Rampa do Cidrão<br>Funchal, Ilha da Madeira</p>
+        <p><strong data-pt="Morada" data-en="Address">Morada</strong><br>Rampa do Cidrão<br>Funchal, Ilha da Madeira</p>
         <p><strong>Instagram</strong><br><a href="https://www.instagram.com/caco_factory/" target="_blank" rel="noopener noreferrer">@caco_factory</a></p>
       </address>
     </section>
@@ -160,6 +162,36 @@
 
   <script>
     document.getElementById("year").textContent = new Date().getFullYear();
+
+    const languageButton = document.querySelector(".language-toggle");
+    const languageFlag = languageButton.querySelector(".language-flag");
+    const languageLabel = languageButton.querySelector(".language-label");
+    const navigation = document.querySelector(".hero-nav");
+    const map = document.querySelector(".map-embed");
+    const pageDescription = document.querySelector('meta[name="description"]');
+
+    languageButton.addEventListener("click", () => {
+      const language = document.documentElement.lang === "pt" ? "en" : "pt";
+      document.documentElement.lang = language;
+
+      document.querySelectorAll("[data-pt][data-en]").forEach((element) => {
+        element.textContent = element.getAttribute(`data-${language}`);
+      });
+
+      document.querySelectorAll("[data-alt-pt][data-alt-en]").forEach((image) => {
+        image.alt = image.getAttribute(`data-alt-${language}`);
+      });
+
+      map.title = map.getAttribute(`data-title-${language}`);
+      navigation.setAttribute("aria-label", language === "en" ? "Main navigation" : "Navegação principal");
+      pageDescription.content = language === "en"
+        ? "Explore the menu, opening hours, location, gallery and features of Caco Factory in Funchal, Madeira."
+        : "Consulte o menu, horário, localização, galeria e comodidades do Caco Factory no Funchal, Madeira.";
+      languageFlag.textContent = language === "en" ? "🇵🇹" : "🇬🇧";
+      languageLabel.textContent = language === "en" ? "Português" : "English";
+      languageButton.setAttribute("aria-label", language === "en" ? "Switch to Portuguese" : "Mudar para inglês");
+      languageButton.setAttribute("aria-pressed", String(language === "en"));
+    });
   </script>
 </body>
 </html>
