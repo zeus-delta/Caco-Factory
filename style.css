@@ -95,6 +95,56 @@ h2 {
   margin-top: 0;
 }
 
+.hours-section h2 {
+  margin-bottom: 0;
+}
+
+.section-kicker {
+  margin: 0.35rem 0 1.5rem;
+  color: #777063;
+  font-size: 1.05rem;
+}
+
+.hours-card {
+  overflow: hidden;
+  border: 1px solid rgba(31, 29, 24, 0.1);
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 14px 35px rgba(31, 29, 24, 0.1);
+}
+
+.hours-row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 1rem;
+  min-height: 58px;
+  padding: 0.85rem 1.25rem;
+  border-bottom: 1px solid #eee8dc;
+}
+
+.hours-row:last-child {
+  border-bottom: 0;
+}
+
+.hours-row span {
+  font-weight: 700;
+}
+
+.hours-row time {
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  background: #fff1c7;
+  color: #7a5312;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.hours-row.closed time {
+  background: #f1eee8;
+  color: #777063;
+}
+
 .button {
   display: inline-block;
   margin-top: 1rem;
@@ -141,6 +191,15 @@ footer {
   section {
     padding-top: 3rem;
     padding-bottom: 3rem;
+  }
+
+  .hours-row {
+    grid-template-columns: 1fr;
+    gap: 0.25rem;
+  }
+
+  .hours-row time {
+    justify-self: start;
   }
 
   .map-embed {
