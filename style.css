@@ -256,6 +256,7 @@ address a {
   margin-top: 1.5rem;
   border: 0;
   border-radius: 10px;
+  pointer-events: none;
 }
 
 :focus-visible {
