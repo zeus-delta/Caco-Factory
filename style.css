@@ -85,6 +85,33 @@ h3 {
   text-underline-offset: 0.2em;
 }
 
+.language-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.3rem 0.6rem;
+  border: 1px solid rgba(255, 255, 255, 0.65);
+  border-radius: 999px;
+  background: rgba(31, 29, 24, 0.35);
+  color: #fff;
+  font: inherit;
+  font-size: clamp(0.8rem, 1.1vw, 0.98rem);
+  font-weight: 600;
+  line-height: 1.2;
+  text-shadow: 0 1px 6px rgba(20, 19, 24, 0.75);
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.language-toggle:hover {
+  background: rgba(31, 29, 24, 0.65);
+}
+
+.language-toggle:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+
 section {
   max-width: 900px;
   margin: 0 auto;
@@ -342,7 +369,8 @@ footer {
     gap: 0.45rem 0.7rem;
   }
 
-  .hero-nav a {
+  .hero-nav a,
+  .language-toggle {
     font-size: 0.77rem;
   }
 
