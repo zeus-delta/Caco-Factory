@@ -41,6 +41,10 @@ header {
     url("gallery/IMG_1328.jpeg") center 45% / cover no-repeat;
 }
 
+.hero-title {
+  transform: translateY(-7vh);
+}
+
 header h1 {
   margin: 0;
   color: var(--logo-gold);
@@ -215,6 +219,10 @@ footer {
   header {
     min-height: 55vh;
     background-position: center 45%;
+  }
+
+  .hero-title {
+    transform: translateY(-4vh);
   }
 
   section {
