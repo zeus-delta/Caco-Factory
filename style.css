@@ -2,6 +2,8 @@ root {
   --yellow: #f4b400;
   --dark: #1f1d18;
   --cream: #fffaf0;
+  --page-bg: #49474A;
+  --page-text: #f5f0e8;
   --orange: #be4b24;
   --hours-accent: #8f351d;
   --logo-gold: #d6b264;
@@ -19,8 +21,8 @@ html {
 body {
   margin: 0;
   font-family: "Trebuchet MS", "Avenir Next", sans-serif;
-  color: var(--dark);
-  background: var(--cream);
+  color: var(--page-text);
+  background: var(--page-bg);
   line-height: 1.6;
 }
 
@@ -90,7 +92,7 @@ section {
 }
 
 h2 {
-  color: var(--orange);
+  color: var(--logo-gold);
   font-size: clamp(2rem, 5vw, 3.5rem);
 }
 
@@ -102,8 +104,9 @@ h2 {
 
 .card {
   padding: 1.5rem;
-  background: #fff;
   border-radius: 10px;
+  background: #fff;
+  color: var(--dark);
   box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
 }
 
@@ -117,7 +120,7 @@ h2 {
 
 .hours-section h2 {
   margin: 0;
-  color: var(--hours-accent);
+  color: var(--logo-gold);
   font-size: clamp(2.5rem, 6vw, 4rem);
   letter-spacing: 0.02em;
 }
@@ -134,7 +137,7 @@ h2 {
 
 .section-kicker {
   margin: 0.75rem 0 1.75rem;
-  color: #777063;
+  color: #e2dacf;
   font-size: 1.05rem;
 }
 
@@ -145,6 +148,7 @@ h2 {
   border: 1px solid rgba(31, 29, 24, 0.1);
   border-radius: 18px;
   background: #fff;
+  color: var(--dark);
   box-shadow: 0 16px 40px rgba(31, 29, 24, 0.12);
   text-align: left;
 }
@@ -193,6 +197,7 @@ h2 {
   border: 1px solid rgba(31, 29, 24, 0.08);
   border-radius: 12px;
   background: #fff;
+  color: var(--dark);
   box-shadow: 0 8px 24px rgba(31, 29, 24, 0.06);
 }
 
@@ -222,6 +227,10 @@ h2 {
   padding: 0.65rem 0.8rem;
   border-radius: 8px;
   background: var(--cream);
+}
+
+address a {
+  color: var(--logo-cream);
 }
 
 .button {
