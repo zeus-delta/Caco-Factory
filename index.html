@@ -6,6 +6,20 @@
   <title>Caco Factory | Funchal</title>
   <meta name="description" content="Consulte o menu, horário, localização, galeria e comodidades do Caco Factory no Funchal, Madeira.">
   <link rel="stylesheet" href="style.css?v=12">
+  <script>
+    const navigationEntry = performance.getEntriesByType("navigation")[0];
+    if (navigationEntry?.type === "reload" && !window.location.hash) {
+      history.scrollRestoration = "manual";
+      window.addEventListener("pageshow", () => {
+        const root = document.documentElement;
+        const previousScrollBehavior = root.style.scrollBehavior;
+        root.style.scrollBehavior = "auto";
+        window.scrollTo(0, 0);
+        root.style.scrollBehavior = previousScrollBehavior;
+        history.scrollRestoration = "auto";
+      }, { once: true });
+    }
+  </script>
 </head>
 
 <body>
