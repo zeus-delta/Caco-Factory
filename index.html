@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Caco Factory | Funchal</title>
   <meta name="description" content="Consulte o menu, horário, localização, galeria e comodidades do Caco Factory no Funchal, Madeira.">
-  <link rel="stylesheet" href="style.css?v=11">
+  <link rel="stylesheet" href="style.css?v=12">
 </head>
 
 <body>
@@ -103,15 +103,19 @@
     <section id="galeria" class="gallery-section">
       <h2 data-pt="Galeria" data-en="Gallery">Galeria</h2>
       <div class="gallery-grid">
-        <img src="gallery/IMG_1329.jpeg" alt="Fotografia do Caco Factory, imagem 1329" data-alt-pt="Fotografia do Caco Factory, imagem 1329" data-alt-en="Caco Factory photo, image 1329" loading="lazy" decoding="async">
-        <img src="gallery/IMG_1330.jpeg" alt="Fotografia do Caco Factory, imagem 1330" data-alt-pt="Fotografia do Caco Factory, imagem 1330" data-alt-en="Caco Factory photo, image 1330" loading="lazy" decoding="async">
-        <img src="gallery/IMG_1331.jpeg" alt="Fotografia do Caco Factory, imagem 1331" data-alt-pt="Fotografia do Caco Factory, imagem 1331" data-alt-en="Caco Factory photo, image 1331" loading="lazy" decoding="async">
-        <img src="gallery/IMG_1332.jpeg" alt="Fotografia do Caco Factory, imagem 1332" data-alt-pt="Fotografia do Caco Factory, imagem 1332" data-alt-en="Caco Factory photo, image 1332" loading="lazy" decoding="async">
-        <img src="gallery/IMG_1333.jpeg" alt="Fotografia do Caco Factory, imagem 1333" data-alt-pt="Fotografia do Caco Factory, imagem 1333" data-alt-en="Caco Factory photo, image 1333" loading="lazy" decoding="async">
-        <img src="gallery/IMG_1334.jpeg" alt="Fotografia do Caco Factory, imagem 1334" data-alt-pt="Fotografia do Caco Factory, imagem 1334" data-alt-en="Caco Factory photo, image 1334" loading="lazy" decoding="async">
-        <img src="gallery/IMG_1335.jpeg" alt="Fotografia do Caco Factory, imagem 1335" data-alt-pt="Fotografia do Caco Factory, imagem 1335" data-alt-en="Caco Factory photo, image 1335" loading="lazy" decoding="async">
-        <img src="gallery/IMG_1336.jpeg" alt="Fotografia do Caco Factory, imagem 1336" data-alt-pt="Fotografia do Caco Factory, imagem 1336" data-alt-en="Caco Factory photo, image 1336" loading="lazy" decoding="async">
+        <button class="gallery-photo-button" type="button"><img src="gallery/IMG_1329.jpeg" alt="Fotografia do Caco Factory, imagem 1329" data-alt-pt="Fotografia do Caco Factory, imagem 1329" data-alt-en="Caco Factory photo, image 1329" loading="lazy" decoding="async"></button>
+        <button class="gallery-photo-button" type="button"><img src="gallery/IMG_1330.jpeg" alt="Fotografia do Caco Factory, imagem 1330" data-alt-pt="Fotografia do Caco Factory, imagem 1330" data-alt-en="Caco Factory photo, image 1330" loading="lazy" decoding="async"></button>
+        <button class="gallery-photo-button" type="button"><img src="gallery/IMG_1331.jpeg" alt="Fotografia do Caco Factory, imagem 1331" data-alt-pt="Fotografia do Caco Factory, imagem 1331" data-alt-en="Caco Factory photo, image 1331" loading="lazy" decoding="async"></button>
+        <button class="gallery-photo-button" type="button"><img src="gallery/IMG_1332.jpeg" alt="Fotografia do Caco Factory, imagem 1332" data-alt-pt="Fotografia do Caco Factory, imagem 1332" data-alt-en="Caco Factory photo, image 1332" loading="lazy" decoding="async"></button>
+        <button class="gallery-photo-button" type="button"><img src="gallery/IMG_1333.jpeg" alt="Fotografia do Caco Factory, imagem 1333" data-alt-pt="Fotografia do Caco Factory, imagem 1333" data-alt-en="Caco Factory photo, image 1333" loading="lazy" decoding="async"></button>
+        <button class="gallery-photo-button" type="button"><img src="gallery/IMG_1334.jpeg" alt="Fotografia do Caco Factory, imagem 1334" data-alt-pt="Fotografia do Caco Factory, imagem 1334" data-alt-en="Caco Factory photo, image 1334" loading="lazy" decoding="async"></button>
+        <button class="gallery-photo-button" type="button"><img src="gallery/IMG_1335.jpeg" alt="Fotografia do Caco Factory, imagem 1335" data-alt-pt="Fotografia do Caco Factory, imagem 1335" data-alt-en="Caco Factory photo, image 1335" loading="lazy" decoding="async"></button>
+        <button class="gallery-photo-button" type="button"><img src="gallery/IMG_1336.jpeg" alt="Fotografia do Caco Factory, imagem 1336" data-alt-pt="Fotografia do Caco Factory, imagem 1336" data-alt-en="Caco Factory photo, image 1336" loading="lazy" decoding="async"></button>
       </div>
+      <dialog class="photo-viewer" aria-label="Pré-visualização da imagem" data-label-pt="Pré-visualização da imagem" data-label-en="Image preview">
+        <button class="photo-viewer-close" type="button" aria-label="Fechar imagem" data-label-pt="Fechar imagem" data-label-en="Close image">×</button>
+        <img class="photo-viewer-image" alt="">
+      </dialog>
     </section>
 
     <section id="horario" class="hours-section">
@@ -169,6 +173,25 @@
     const navigation = document.querySelector(".hero-nav");
     const map = document.querySelector(".map-embed");
     const pageDescription = document.querySelector('meta[name="description"]');
+    const photoViewer = document.querySelector(".photo-viewer");
+    const photoViewerImage = photoViewer.querySelector(".photo-viewer-image");
+    const photoViewerClose = photoViewer.querySelector(".photo-viewer-close");
+
+    document.querySelectorAll(".gallery-photo-button").forEach((button) => {
+      button.addEventListener("click", () => {
+        const thumbnail = button.querySelector("img");
+        photoViewerImage.src = thumbnail.currentSrc || thumbnail.src;
+        photoViewerImage.alt = thumbnail.alt;
+        photoViewer.showModal();
+      });
+    });
+
+    photoViewerClose.addEventListener("click", () => photoViewer.close());
+    photoViewer.addEventListener("click", (event) => {
+      if (event.target === photoViewer) {
+        photoViewer.close();
+      }
+    });
 
     languageButton.addEventListener("click", () => {
       const language = document.documentElement.lang === "pt" ? "en" : "pt";
@@ -183,6 +206,8 @@
       });
 
       map.title = map.getAttribute(`data-title-${language}`);
+      photoViewer.setAttribute("aria-label", photoViewer.getAttribute(`data-label-${language}`));
+      photoViewerClose.setAttribute("aria-label", photoViewerClose.getAttribute(`data-label-${language}`));
       navigation.setAttribute("aria-label", language === "en" ? "Main navigation" : "Navegação principal");
       pageDescription.content = language === "en"
         ? "Explore the menu, opening hours, location, gallery and features of Caco Factory in Funchal, Madeira."

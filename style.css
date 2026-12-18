@@ -183,6 +183,15 @@ h2 {
   margin-top: 1.5rem;
 }
 
+.gallery-photo-button {
+  display: block;
+  padding: 0;
+  border: 0;
+  border-radius: 12px;
+  background: transparent;
+  cursor: zoom-in;
+}
+
 .gallery-grid img {
   display: block;
   width: 100%;
@@ -190,6 +199,53 @@ h2 {
   border-radius: 12px;
   object-fit: cover;
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+}
+
+.gallery-photo-button:focus-visible {
+  outline-offset: 4px;
+}
+
+.photo-viewer {
+  position: fixed;
+  width: min(94vw, 1100px);
+  max-width: none;
+  max-height: 90vh;
+  padding: 2.75rem 1rem 1rem;
+  overflow: visible;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 14px;
+  background: #242226;
+  color: #fff;
+}
+
+.photo-viewer::backdrop {
+  background: rgba(15, 14, 16, 0.88);
+}
+
+.photo-viewer-image {
+  display: block;
+  width: 100%;
+  max-height: calc(90vh - 4rem);
+  object-fit: contain;
+}
+
+.photo-viewer-close {
+  position: absolute;
+  top: 0.35rem;
+  right: 0.65rem;
+  padding: 0.1rem 0.55rem;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: #fff;
+  font: inherit;
+  font-size: 2rem;
+  line-height: 1.2;
+  cursor: pointer;
+}
+
+.photo-viewer-close:hover {
+  background: rgba(255, 255, 255, 0.15);
 }
 
 .hours-section {
